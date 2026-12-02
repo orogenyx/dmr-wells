@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-11-25T21:09:01Z",
+  "fetched": "2026-12-02T10:15:43Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -500,7 +500,7 @@
     {
       "file": "43238",
       "api": "33-053-10877",
-      "well": "BRENDA FED 32-5-8-17 1H",
+      "well": "BRENDA FED 32-5-8-17 1HF",
       "operator": "Phoenix Operating LLC",
       "status": "DRL",
       "location": "NENE 32-146-98",
@@ -513,7 +513,7 @@
     {
       "file": "43237",
       "api": "33-053-10876",
-      "well": "BRENDA FED 32-5-8-17 2H",
+      "well": "BRENDA FED 32-5-8-17 2HF",
       "operator": "Phoenix Operating LLC",
       "status": "DRL",
       "location": "NENE 32-146-98",
@@ -526,7 +526,7 @@
     {
       "file": "43236",
       "api": "33-053-10875",
-      "well": "BRENDA FED 32-5-8-17 3H",
+      "well": "BRENDA FED 32-5-8-17 3HF",
       "operator": "Phoenix Operating LLC",
       "status": "DRL",
       "location": "NENE 32-146-98",
@@ -539,7 +539,7 @@
     {
       "file": "43235",
       "api": "33-053-10874",
-      "well": "BRENDA FED 32-5-8-17 4H",
+      "well": "BRENDA FED 32-5-8-17 4HF",
       "operator": "Phoenix Operating LLC",
       "status": "DRL",
       "location": "NENE 32-146-98",
@@ -3778,7 +3778,7 @@
       "api": "33-023-01763",
       "well": "SPACKLER 27-26-25 1H",
       "operator": "Phoenix Operating LLC",
-      "status": "DRL",
+      "status": "Confidential",
       "location": "NWNW 27-162-95",
       "county": "DIVIDE",
       "field": "NOONAN",
@@ -3791,7 +3791,7 @@
       "api": "33-023-01764",
       "well": "SPACKLER 27-26-25 2H",
       "operator": "Phoenix Operating LLC",
-      "status": "DRL",
+      "status": "Confidential",
       "location": "NWNW 27-162-95",
       "county": "DIVIDE",
       "field": "NOONAN",
@@ -3804,7 +3804,7 @@
       "api": "33-023-01765",
       "well": "SPACKLER 27-26-25 3H",
       "operator": "Phoenix Operating LLC",
-      "status": "DRL",
+      "status": "Confidential",
       "location": "NWNW 27-162-95",
       "county": "DIVIDE",
       "field": "NOONAN",
@@ -3817,7 +3817,7 @@
       "api": "33-023-01766",
       "well": "SPACKLER 27-26-25 4H",
       "operator": "Phoenix Operating LLC",
-      "status": "DRL",
+      "status": "Confidential",
       "location": "NWNW 27-162-95",
       "county": "DIVIDE",
       "field": "NOONAN",
@@ -3830,7 +3830,7 @@
       "api": "33-023-01767",
       "well": "SPACKLER 27-26-25 5H",
       "operator": "Phoenix Operating LLC",
-      "status": "DRL",
+      "status": "Confidential",
       "location": "NWNW 27-162-95",
       "county": "DIVIDE",
       "field": "NOONAN",
