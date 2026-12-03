@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-02T10:15:43Z",
+  "fetched": "2026-12-03T14:35:46Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -2136,22 +2136,9 @@
       "longitude": null
     },
     {
-      "file": "43486",
-      "api": "33-053-10931",
-      "well": "JOHN 29-20-17 2H",
-      "operator": "Phoenix Operating LLC",
-      "status": "LOC",
-      "location": "NENE 32-146-98",
-      "county": "MCKENZIE",
-      "field": "RANCH CREEK",
-      "footages": "",
-      "latitude": null,
-      "longitude": null
-    },
-    {
       "file": "43485",
       "api": "33-053-10930",
-      "well": "JOHN 29-20-17 3H",
+      "well": "JOHN 29-20-17 2H",
       "operator": "Phoenix Operating LLC",
       "status": "LOC",
       "location": "NENE 32-146-98",
@@ -2164,7 +2151,7 @@
     {
       "file": "43484",
       "api": "33-053-10929",
-      "well": "JOHN 29-20-17 4H",
+      "well": "JOHN 29-20-17 3H",
       "operator": "Phoenix Operating LLC",
       "status": "LOC",
       "location": "NENE 32-146-98",
@@ -2177,7 +2164,20 @@
     {
       "file": "43483",
       "api": "33-053-10928",
-      "well": "JOHN 29-20-17 5H",
+      "well": "JOHN 29-20-17 4H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENE 32-146-98",
+      "county": "MCKENZIE",
+      "field": "RANCH CREEK",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43486",
+      "api": "33-053-10931",
+      "well": "JOHN 30-19-18 1H-LL",
       "operator": "Phoenix Operating LLC",
       "status": "LOC",
       "location": "NENE 32-146-98",
@@ -3761,11 +3761,63 @@
       "longitude": null
     },
     {
+      "file": "43535",
+      "api": "33-053-10938",
+      "well": "SIKORA FED 15-10-3 1HF",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NWNE 22-145-98",
+      "county": "MCKENZIE",
+      "field": "CHARLIE BOB",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43536",
+      "api": "33-053-10939",
+      "well": "SIKORA FED 15-10-3 2HF",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NWNE 22-145-98",
+      "county": "MCKENZIE",
+      "field": "CHARLIE BOB",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43537",
+      "api": "33-053-10940",
+      "well": "SIKORA FED 15-10-3 3HF",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NWNE 22-145-98",
+      "county": "MCKENZIE",
+      "field": "CHARLIE BOB",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43538",
+      "api": "33-053-10941",
+      "well": "SIKORA FED 15-10-3 4HF",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NWNE 22-145-98",
+      "county": "MCKENZIE",
+      "field": "CHARLIE BOB",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "file": "42915",
       "api": "33-023-01800",
       "well": "SPACKLER 1 SWD",
       "operator": "Phoenix Operating LLC",
-      "status": "DRL",
+      "status": "A",
       "location": "NWNW 27-162-95",
       "county": "DIVIDE",
       "field": "NOONAN",
