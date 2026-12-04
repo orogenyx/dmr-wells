@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-03T14:35:46Z",
+  "fetched": "2026-12-04T20:23:47Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -550,6 +550,19 @@
       "longitude": null
     },
     {
+      "file": "17965",
+      "api": "33-053-03002",
+      "well": "BROCKMEIER 1-1H",
+      "operator": "Phoenix Operating LLC",
+      "status": "A",
+      "location": "NWNW 1-146-98",
+      "county": "MCKENZIE",
+      "field": "MARY",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "file": "42749",
       "api": "33-023-01773",
       "well": "BRYNN FERRARI 1 SWD",
@@ -697,7 +710,7 @@
       "api": "33-023-01802",
       "well": "CADDYSHACK 1 SWD",
       "operator": "Phoenix Operating LLC",
-      "status": "DRL",
+      "status": "A",
       "location": "NWNW 27-162-95",
       "county": "DIVIDE",
       "field": "NOONAN",
@@ -2240,6 +2253,19 @@
       "longitude": null
     },
     {
+      "file": "43546",
+      "api": "33-053-10943",
+      "well": "LEATHERMAN 1 SWD",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "SESW 12-146-99",
+      "county": "MCKENZIE",
+      "field": "RANCH CREEK",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "file": "43131",
       "api": "33-053-10845",
       "well": "LEATHERMAN 12-1-36-25 1H",
@@ -2623,6 +2649,19 @@
       "operator": "Phoenix Operating LLC",
       "status": "LOC",
       "location": "NWNE 25-147-99",
+      "county": "MCKENZIE",
+      "field": "RANCH CREEK",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "29627",
+      "api": "33-053-06350",
+      "well": "MARY 1-16XH",
+      "operator": "Phoenix Operating LLC",
+      "status": "A",
+      "location": "SESW 16-146-98",
       "county": "MCKENZIE",
       "field": "RANCH CREEK",
       "footages": "",
@@ -3072,6 +3111,19 @@
       "longitude": null
     },
     {
+      "file": "19161",
+      "api": "33-053-03185",
+      "well": "ORF 1-17H",
+      "operator": "Phoenix Operating LLC",
+      "status": "A",
+      "location": "NENW 17-146-98",
+      "county": "MCKENZIE",
+      "field": "RANCH CREEK",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "file": "42623",
       "api": "33-105-06773",
       "well": "PETERSON 22-15-10-3 1H",
@@ -3340,6 +3392,45 @@
       "location": "LOT4 4-157-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "21884",
+      "api": "33-053-03872",
+      "well": "POJORLIE 21-2-1H",
+      "operator": "Phoenix Operating LLC",
+      "status": "A",
+      "location": "LOT3 2-146-98",
+      "county": "MCKENZIE",
+      "field": "RANCH COULEE",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43548",
+      "api": "33-013-02107",
+      "well": "PUMA FED 29-32-5-8 1HF",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 29-163-94",
+      "county": "BURKE",
+      "field": "FORTHUN",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43549",
+      "api": "33-013-02108",
+      "well": "PUMA FED 29-32-5-8 2HF",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 29-163-94",
+      "county": "BURKE",
+      "field": "FORTHUN",
       "footages": "",
       "latitude": null,
       "longitude": null
