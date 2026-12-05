@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-04T20:23:47Z",
+  "fetched": "2026-12-05T19:56:43Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -3426,6 +3426,45 @@
       "file": "43549",
       "api": "33-013-02108",
       "well": "PUMA FED 29-32-5-8 2HF",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 29-163-94",
+      "county": "BURKE",
+      "field": "FORTHUN",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43550",
+      "api": "33-013-02109",
+      "well": "PUMA FED 29-32-5-8 3HF",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 29-163-94",
+      "county": "BURKE",
+      "field": "FORTHUN",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43551",
+      "api": "33-013-02110",
+      "well": "PUMA FED 29-32-5-8 4HF",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 29-163-94",
+      "county": "BURKE",
+      "field": "FORTHUN",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43552",
+      "api": "33-013-02111",
+      "well": "PUMA FED 29-32-5-8 5HF",
       "operator": "Phoenix Operating LLC",
       "status": "LOC",
       "location": "NENW 29-163-94",
