@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-10T02:31:04Z",
+  "fetched": "2026-12-11T05:24:34Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -4025,7 +4025,7 @@
       "api": "33-061-05622",
       "well": "STANLEY 30-31-6 1H",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "NWNE 30-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
@@ -4038,7 +4038,7 @@
       "api": "33-061-05623",
       "well": "STANLEY 30-31-6 2H",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "NWNE 30-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
@@ -4051,7 +4051,7 @@
       "api": "33-061-05624",
       "well": "STANLEY 30-31-6 3H",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "NWNE 30-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
@@ -4064,7 +4064,7 @@
       "api": "33-061-05625",
       "well": "STANLEY 30-31-6 4H",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "NWNE 30-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
