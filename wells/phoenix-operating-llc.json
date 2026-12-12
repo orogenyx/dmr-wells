@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-11T05:24:34Z",
+  "fetched": "2026-12-12T05:15:32Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -4077,7 +4077,7 @@
       "api": "33-061-05648",
       "well": "STANLEY EAST 1 SWD",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "NWNE 30-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
