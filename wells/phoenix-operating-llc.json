@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-12T05:15:32Z",
+  "fetched": "2026-12-15T09:35:05Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -2153,7 +2153,7 @@
       "api": "33-053-10930",
       "well": "JOHN 29-20-17 2H",
       "operator": "Phoenix Operating LLC",
-      "status": "LOC",
+      "status": "DRL",
       "location": "NENE 32-146-98",
       "county": "MCKENZIE",
       "field": "RANCH CREEK",
@@ -2179,7 +2179,7 @@
       "api": "33-053-10928",
       "well": "JOHN 29-20-17 4H",
       "operator": "Phoenix Operating LLC",
-      "status": "LOC",
+      "status": "DRL",
       "location": "NENE 32-146-98",
       "county": "MCKENZIE",
       "field": "RANCH CREEK",
@@ -2192,7 +2192,7 @@
       "api": "33-053-10931",
       "well": "JOHN 30-19-18 1H-LL",
       "operator": "Phoenix Operating LLC",
-      "status": "LOC",
+      "status": "DRL",
       "location": "NENE 32-146-98",
       "county": "MCKENZIE",
       "field": "RANCH CREEK",
