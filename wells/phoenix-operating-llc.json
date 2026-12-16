@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-15T09:35:05Z",
+  "fetched": "2026-12-16T05:38:18Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -2877,6 +2877,58 @@
       "longitude": null
     },
     {
+      "file": "43573",
+      "api": "33-013-02113",
+      "well": "MONTANA 26-35-2-11 2H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 26-163-93",
+      "county": "BURKE",
+      "field": "BLACK SLOUGH",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43574",
+      "api": "33-013-02114",
+      "well": "MONTANA 26-35-2-11 3H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 26-163-93",
+      "county": "BURKE",
+      "field": "BLACK SLOUGH",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43575",
+      "api": "33-013-02115",
+      "well": "MONTANA 26-35-2-11 4H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 26-163-93",
+      "county": "BURKE",
+      "field": "BLACK SLOUGH",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43576",
+      "api": "33-013-02116",
+      "well": "MONTANA 26-35-2-11 5H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 26-163-93",
+      "county": "BURKE",
+      "field": "BLACK SLOUGH",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "file": "42779",
       "api": "33-053-10768",
       "well": "MORRIS 1 SWD",
@@ -2950,6 +3002,19 @@
       "location": "SESW 11-146-99",
       "county": "MCKENZIE",
       "field": "RANCH CREEK",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43577",
+      "api": "33-061-05740",
+      "well": "MVG 1 SWD",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENE 23-155-90",
+      "county": "MOUNTRAIL",
+      "field": "STANLEY",
       "footages": "",
       "latitude": null,
       "longitude": null
