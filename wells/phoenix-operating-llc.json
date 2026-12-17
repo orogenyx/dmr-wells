@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-16T05:38:18Z",
+  "fetched": "2026-12-17T17:42:16Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -2166,7 +2166,7 @@
       "api": "33-053-10929",
       "well": "JOHN 29-20-17 3H",
       "operator": "Phoenix Operating LLC",
-      "status": "LOC",
+      "status": "DRL",
       "location": "NENE 32-146-98",
       "county": "MCKENZIE",
       "field": "RANCH CREEK",
@@ -2235,6 +2235,58 @@
       "location": "SESE 22-160-98",
       "county": "DIVIDE",
       "field": "SKABO",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43584",
+      "api": "33-105-06946",
+      "well": "KURGAN 31-30-19 1H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "LOT3 6-158-101",
+      "county": "WILLIAMS",
+      "field": "ZAHL",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43585",
+      "api": "33-105-06947",
+      "well": "KURGAN 31-30-19 2H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "LOT3 6-158-101",
+      "county": "WILLIAMS",
+      "field": "ZAHL",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43586",
+      "api": "33-105-06948",
+      "well": "KURGAN 31-30-19 3H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "LOT3 6-158-101",
+      "county": "WILLIAMS",
+      "field": "ZAHL",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43587",
+      "api": "33-105-06949",
+      "well": "KURGAN 31-30-19 4H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "LOT3 6-158-101",
+      "county": "WILLIAMS",
+      "field": "ZAHL",
       "footages": "",
       "latitude": null,
       "longitude": null
