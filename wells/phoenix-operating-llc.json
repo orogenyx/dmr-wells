@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-17T17:42:16Z",
+  "fetched": "2026-12-18T17:27:12Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -2686,7 +2686,7 @@
       "api": "33-025-05131",
       "well": "Marshall 2 SWD",
       "operator": "Phoenix Operating LLC",
-      "status": "LOC",
+      "status": "EXP",
       "location": "NWNW 13-144-94",
       "county": "DUNN",
       "field": "MURPHY CREEK",
