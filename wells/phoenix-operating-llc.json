@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-18T17:27:12Z",
+  "fetched": "2026-12-19T16:36:41Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -1242,6 +1242,32 @@
       "file": "43419",
       "api": "33-105-06918",
       "well": "DAVEY DRILL 29-32-2-12 5H-LL",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 29-157-103",
+      "county": "WILLIAMS",
+      "field": "STRANDAHL",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43589",
+      "api": "33-105-06951",
+      "well": "DAVEY DRILL 29-32-3-10 1HF-LL",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 29-157-103",
+      "county": "WILLIAMS",
+      "field": "STRANDAHL",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43590",
+      "api": "33-105-06952",
+      "well": "DAVEY DRILL FED 29-32-2-11 2HF",
       "operator": "Phoenix Operating LLC",
       "status": "LOC",
       "location": "NENW 29-157-103",

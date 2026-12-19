@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T17:27:12Z",
+  "generated": "2026-12-19T16:36:41Z",
   "operators": [
     {
       "operator": "Phoenix Operating LLC",
       "slug": "phoenix-operating-llc",
       "file": "wells/phoenix-operating-llc.json",
-      "wells": 379,
-      "fetched": "2026-12-18T17:27:12Z"
+      "wells": 381,
+      "fetched": "2026-12-19T16:36:41Z"
     }
   ]
 }
