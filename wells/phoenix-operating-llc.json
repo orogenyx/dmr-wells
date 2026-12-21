@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-19T16:36:41Z",
+  "fetched": "2026-12-21T20:51:21Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -1165,7 +1165,7 @@
       "api": "33-023-01801",
       "well": "DANNY NOONAN 1 SWD",
       "operator": "Phoenix Operating LLC",
-      "status": "DRL",
+      "status": "A",
       "location": "SWSE 28-162-95",
       "county": "DIVIDE",
       "field": "NOONAN",
@@ -2218,7 +2218,7 @@
       "api": "33-053-10931",
       "well": "JOHN 30-19-18 1H-LL",
       "operator": "Phoenix Operating LLC",
-      "status": "DRL",
+      "status": "LOC",
       "location": "NENE 32-146-98",
       "county": "MCKENZIE",
       "field": "RANCH CREEK",
@@ -4575,6 +4575,19 @@
       "location": "NWNE 31-162-102",
       "county": "DIVIDE",
       "field": "ALKABO",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43591",
+      "api": "33-061-05741",
+      "well": "VICTORIA 13-12-1 2H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENE 23-155-90",
+      "county": "MOUNTRAIL",
+      "field": "STANLEY",
       "footages": "",
       "latitude": null,
       "longitude": null
