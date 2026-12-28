@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-24T18:22:15Z",
+  "fetched": "2026-12-28T22:01:35Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -454,6 +454,19 @@
       "location": "LOT1 5-159-98",
       "county": "WILLIAMS",
       "field": "SKABO",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43600",
+      "api": "33-013-02119",
+      "well": "BRADY 27-34-3-10 2H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 27-163-93",
+      "county": "BURKE",
+      "field": "BLACK SLOUGH",
       "footages": "",
       "latitude": null,
       "longitude": null
