@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-28T22:01:35Z",
+  "fetched": "2026-12-29T19:40:13Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -4272,7 +4272,7 @@
       "api": "33-061-05617",
       "well": "T JOHNSON 32-5-8 1HF",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "SESW 29-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
@@ -4311,7 +4311,7 @@
       "api": "33-061-05620",
       "well": "T JOHNSON 32-5-8 4HF",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "SESW 29-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
@@ -4337,7 +4337,7 @@
       "api": "33-061-05666",
       "well": "T JOHNSON FED 32-5-8 3HFR",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "SESW 29-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
