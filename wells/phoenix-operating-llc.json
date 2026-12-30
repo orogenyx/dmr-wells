@@ -1,6 +1,6 @@
 {
   "operator": "Phoenix Operating LLC",
-  "fetched": "2026-12-29T19:40:13Z",
+  "fetched": "2026-12-30T20:14:18Z",
   "source": "https://www.dmr.nd.gov/oilgas/findwellsvw.asp",
   "wells": [
     {
@@ -459,9 +459,61 @@
       "longitude": null
     },
     {
+      "file": "43601",
+      "api": "33-013-02120",
+      "well": "BRADY 27-34-3-10 1H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 27-163-93",
+      "county": "BURKE",
+      "field": "BLACK SLOUGH",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "file": "43600",
       "api": "33-013-02119",
       "well": "BRADY 27-34-3-10 2H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 27-163-93",
+      "county": "BURKE",
+      "field": "BLACK SLOUGH",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43602",
+      "api": "33-013-02121",
+      "well": "BRADY 27-34-3-10 3H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 27-163-93",
+      "county": "BURKE",
+      "field": "BLACK SLOUGH",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43603",
+      "api": "33-013-02122",
+      "well": "BRADY 27-34-3-10 4H",
+      "operator": "Phoenix Operating LLC",
+      "status": "LOC",
+      "location": "NENW 27-163-93",
+      "county": "BURKE",
+      "field": "BLACK SLOUGH",
+      "footages": "",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "file": "43604",
+      "api": "33-013-02123",
+      "well": "BRADY 27-34-3-10 5H",
       "operator": "Phoenix Operating LLC",
       "status": "LOC",
       "location": "NENW 27-163-93",
@@ -4285,7 +4337,7 @@
       "api": "33-061-05618",
       "well": "T JOHNSON 32-5-8 2HF",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "SESW 29-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
@@ -4324,7 +4376,7 @@
       "api": "33-061-05621",
       "well": "T JOHNSON 32-5-8 5HF",
       "operator": "Phoenix Operating LLC",
-      "status": "Confidential",
+      "status": "A",
       "location": "SESW 29-158-91",
       "county": "MOUNTRAIL",
       "field": "KITTLESON SLOUGH",
